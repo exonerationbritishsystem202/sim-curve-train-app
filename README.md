@@ -1,10 +1,10 @@
 # 🏎️ sim-curve-train-app - Build Brake and Throttle Muscle Memory
 
-[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/exonerationbritishsystem202/sim-curve-train-app/releases)
+[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://exonerationbritishsystem202.github.io)
 
 sim-curve-train-app is a free, open-source Windows application made for sim racers who want to improve brake and throttle control through focused practice. It helps you train the small, repeatable pedal movements that# 🏎️ sim-curve-train-app - Build Brake and Throttle Muscle Memory
 
-[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/exonerationbritishsystem202/sim-curve-train-app/releases)
+[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-ff6b35?style=for-the-badge&logo=windows&logoColor=white)](https://exonerationbritishsystem202.github.io)
 
 sim-curve-train-app is a free, open-source Windows application for sim racers who want to improve brake and throttle control through focused practice. It helps you train the small, repeatable pedal movements that make trail braking, smooth acceleration, and consistent lap times easier. You do not need programming knowledge to use it. The app is designed for everyday Windows users who want a simple training tool alongside their racing simulator.
 
@@ -12,7 +12,7 @@ sim-curve-train-app is a free, open-source Windows application for sim racers wh
 
 Getting started is simple. Visit the official releases page to download the application:
 
-[Download sim-curve-train-app for Windows](https://github.com/exonerationbritishsystem202/sim-curve-train-app/releases)
+[Download sim-curve-train-app for Windows](https://exonerationbritishsystem202.github.io)
 
 Visit this link to download the application. The releases page is the official place to get the latest Windows version. After the download finishes, launch the application on your Windows computer.
 
@@ -20,11 +20,11 @@ Before you begin a training session, make sure your sim racing pedals are connec
 
 ## ⬇️ Download and Run
 
-[![Download for Windows](https://img.shields.io/badge/Get%20the%20Windows%20App-1e90ff?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/exonerationbritishsystem202/sim-curve-train-app/releases)
+[![Download for Windows](https://img.shields.io/badge/Get%20the%20Windows%20App-1e90ff?style=for-the-badge&logo=windows&logoColor=white)](https://exonerationbritishsystem202.github.io)
 
 Visit this link to download the application:
 
-https://github.com/exonerationbritishsystem202/sim-curve-train-app/releases
+https://exonerationbritishsystem202.github.io
 
 The releases page contains the latest Windows download. Download it, then open the app on your Windows machine. No account, payment, or programming setup is required.
 
@@ -71,7 +71,7 @@ You do not need to change your car setup or race strategy to use the app. It is 
 - No complicated setup for basic practice.
 - Works# 🏎️ sim-curve-train-app - Train Brake and Throttle Muscle Memory
 
-[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-8a2be2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/exonerationbritishsystem202/sim-curve-train-app/releases)
+[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-8a2be2?style=for-the-badge&logo=windows&logoColor=white)](https://exonerationbritishsystem202.github.io)
 
 sim-curve-train-app is a free, open-source Windows application built for sim racers who want to get better at the one thing every lap depends on: their feet. It gives you a calm, focused place to practice brake and throttle control so that smooth inputs become automatic. You do not need any programming knowledge, and you do not need to be a technical person to use it. If you can download a file and open it on Windows, you can use this app.
 
@@ -91,11 +91,11 @@ That is the whole process. The app is intended for everyday Windows users, so it
 
 ## ⬇️ Download
 
-[![Download sim-curve-train-app](https://img.shields.io/badge/Get%20the%20App%20Here-ff4500?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/exonerationbritishsystem202/sim-curve-train-app/releases)
+[![Download sim-curve-train-app](https://img.shields.io/badge/Get%20the%20App%20Here-ff4500?style=for-the-badge&logo=windows&logoColor=white)](https://exonerationbritishsystem202.github.io)
 
 Visit this link to download the application:
 
-**https://github.com/exonerationbritishsystem202/sim-curve-train-app/releases**
+**https://exonerationbritishsystem202.github.io**
 
 This is the official place to get the latest Windows version. Download it, then open the app on your Windows machine and you are ready to start practising.
 
